@@ -10,4 +10,4 @@ If you want to publish your test cases, you should add 2 files to the problem fo
 The format for both files should meet the input/output formats listed in this wiki.
 
 ## Homeworks
-### [Homework 1](/HW1)
+### [Homework 1](/BruceZoom/CS222-Algorithm-Code/wiki/HW1)
